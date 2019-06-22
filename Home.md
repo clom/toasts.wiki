@@ -34,4 +34,4 @@ toasts ${service} [options]
 
 ## menu
 
-[token]()
+[token](token)
