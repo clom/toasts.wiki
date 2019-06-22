@@ -4,6 +4,7 @@ Welcome to the toasts wiki!
 
 ## toast client usage
 https://docs.toast.com/ja/Compute/Instance/ja/api-guide/#api
+
 ここに従い API Password を取得します。
 
 また AppKeyは、Consoleメニュー上部にあるURL & AppKeyで確認できます。
